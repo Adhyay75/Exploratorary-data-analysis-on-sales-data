@@ -1,0 +1,27 @@
+Order Date,Order ID,Product Name,Category,Region,Units,Net Sales,Unit Cost,Discount Amount,Returned
+2023-01-12,ORD-23001,Desk lamp,Home,North,2,4998.00,1250.00,0.00,No
+2023-02-08,ORD-23002,Water bottle,Accessories,West,3,2157.30,320.00,239.70,No
+2023-03-21,ORD-23003,Notebook,Stationery,East,5,745.00,55.00,0.00,No
+2023-04-14,ORD-23004,Backpack,Accessories,South,1,3499.00,1650.00,0.00,No
+2023-05-19,ORD-23005,Headphones,Electronics,North,2,13998.00,3700.00,0.00,No
+2023-06-03,ORD-23006,Water bottle,Accessories,East,4,2876.40,320.00,319.60,No
+2023-07-25,ORD-23007,Desk lamp,Home,West,1,2499.00,1250.00,0.00,No
+2023-08-11,ORD-23008,Notebook,Stationery,South,8,1192.00,55.00,0.00,No
+2023-09-07,ORD-23009,Backpack,Accessories,North,2,6648.10,1650.00,349.90,No
+2023-10-16,ORD-23010,Headphones,Electronics,East,1,6999.00,3700.00,0.00,No
+2023-11-23,ORD-23011,Water bottle,Accessories,South,6,4314.60,320.00,479.40,Yes
+2023-12-05,ORD-23012,Desk lamp,Home,North,3,6747.30,1250.00,749.70,No
+2024-01-10,ORD-24001,Desk lamp,Home,North,2,4998.00,1250.00,0.00,No
+2024-02-18,ORD-24002,Water bottle,Accessories,West,5,3595.50,320.00,399.50,No
+2024-03-09,ORD-24003,Notebook,Stationery,East,7,1043.00,55.00,0.00,No
+2024-04-20,ORD-24004,Backpack,Accessories,South,2,6998.00,1650.00,0.00,No
+2024-05-13,ORD-24005,Headphones,Electronics,North,3,20997.00,3700.00,0.00,No
+2024-06-06,ORD-24006,Water bottle,Accessories,East,4,2876.40,320.00,319.60,No
+2024-07-17,ORD-24007,Desk lamp,Home,West,2,4998.00,1250.00,0.00,No
+2024-08-29,ORD-24008,Notebook,Stationery,South,6,894.00,55.00,0.00,No
+2024-09-02,ORD-24009,Backpack,Accessories,North,1,3499.00,1650.00,0.00,No
+2024-10-22,ORD-24010,Headphones,Electronics,East,2,13998.00,3700.00,0.00,No
+2024-11-15,ORD-24011,Water bottle,Accessories,,3,2157.30,320.00,239.70,No
+2024-12-12,ORD-24012,Desk lamp,Home,North,4,8996.40,1250.00,999.60,No
+2024-12-12,ORD-24012,Notebook,Stationery,North,2,298.00,55.00,0.00,No
+2024-12-12,ORD-24012,Notebook,Stationery,North,2,298.00,55.00,0.00,No
